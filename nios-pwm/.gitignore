@@ -1,0 +1,40 @@
+# Quartus II build & database directories
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+
+# Generated Qsys output (rebuilt from nios2_sys.qsys)
+nios2_sys/
+*.sopcinfo
+*.html
+*.cmp
+
+# Generated reports, bitstreams & logs
+*.rpt
+*.summary
+*.smsg
+*.pin
+*.done
+*.jdi
+*.sld
+*.sof
+*.pof
+*.jic
+*.rbf
+*.ttf
+*.qws
+*.bak
+*.orig
+
+# Nios II Eclipse / SBT generated BSP & build outputs
+software/*_bsp/
+software/*/obj/
+software/*/*.elf
+software/*/*.map
+software/*/*.objdump
+software/.metadata/
+.cproject
+.project
+.settings/

@@ -15,8 +15,8 @@ Ebay EP2C5T144C8N minimal board.
 
 ## Board Specs
 
-* 50 Mhz oscillator
-* EEPROM
+* 50 Mhz oscillator (PIN_17)
+* EPCS4 512K EEPROM
 * 2 Programming Headers: Active Serial (AS), JTAG
 * LEDs: D3 (PWR), D2 (PIN_3), D4 (PIN_7), D6(PIN_9)
 * User Button: key (PIN_144)

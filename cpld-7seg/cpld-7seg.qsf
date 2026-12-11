@@ -52,4 +52,4 @@ set_global_assignment -name STRATIX_DEVICE_IO_STANDARD "3.3-V LVTTL"
 set_global_assignment -name POWER_PRESET_COOLING_SOLUTION "NO HEAT SINK WITH STILL AIR"
 set_location_assignment PIN_12 -to clk
 set_location_assignment PIN_77 -to led
-set_global_assignment -name VERILOG_FILE output_files/seven_segment.v
+set_global_assignment -name VERILOG_FILE seven_segment.v
