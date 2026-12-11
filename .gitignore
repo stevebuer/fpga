@@ -1,0 +1,22 @@
+# Quartus II build & database directories
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+
+# Generated reports, bitstreams & logs
+*.rpt
+*.summary
+*.smsg
+*.pin
+*.done
+*.jdi
+*.sld
+*.sof
+*.pof
+*.rbf
+*.ttf
+*.qws
+*.bak
+*.orig
