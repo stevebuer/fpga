@@ -16,6 +16,12 @@ Ebay EPM240T100I5N board
 * JTAG Header
 * 5V Power Connector
 * 100 pins
+* 2 LEDS
+
+### Pin Assignments
+
+* D2 (PWR), D1 (PIN_77)
+* Clock (PIN_12)
 
 ## References
 
