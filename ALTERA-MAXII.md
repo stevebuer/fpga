@@ -2,7 +2,7 @@
 
 Ebay EPM240T100I5N board
 
-<img width="400" src="img/altera_maxII.png">
+<img width="400" src="altera_maxII.png">
 
 ## Device Specs
 

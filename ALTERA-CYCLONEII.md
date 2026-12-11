@@ -2,7 +2,7 @@
 
 Ebay EP2C5T144C8N minimal board.
 
-<img width="400" src="img/altera_cycloneII.png">
+<img width="400" src="altera_cycloneII.png">
 
 ## Device Specs
 
